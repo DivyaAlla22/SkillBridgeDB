@@ -11,8 +11,8 @@
 
 | Role | Email | Password |
 |------|-------|----------|
-| Student | Divya@Student1 | SkillBridge@2026 |
-| Trainer | alladivya32@gmail.com | SkillBridge@2026 |
+| Student | alladivya32+student@gmail.com | SkillBridge@2026 |
+| Trainer | alladivya32+trainer@gmail.com | SkillBridge@2026 |
 | Institution | alladivya32+institution@gmail.com | SkillBridge@2026 |
 | Programme Manager | alladivya32+pm@gmail.com | SkillBridge@2026 |
 | Monitoring Officer | alladivya32+monitor@gmail.com | SkillBridge@2026 |
