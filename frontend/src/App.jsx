@@ -1,7 +1,7 @@
 import { useUser, SignIn, SignUp, UserButton, useClerk } from "@clerk/clerk-react";
 import { useState, useEffect } from "react";
 
-const API = "http://localhost:5000/api";
+const API = "https://skillbridgedb.onrender.com";
 const formatDate = (dateStr) => new Date(dateStr).toLocaleDateString('en-IN', {
   day: 'numeric', month: 'short', year: 'numeric'
 });
